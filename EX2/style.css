@@ -1,0 +1,84 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial;
+    }
+
+    nav {
+        background: #333;
+        color: #fff;
+        padding: 20px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    /* Desktop menu */
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+    }
+
+    ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    /* Hamburger icon (hidden on desktop) */
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 6px;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        width: 28px;
+        height: 3px;
+        background: white;
+    }
+
+    /* Hidden checkbox */
+    #menu-toggle {
+        display: none;
+    }
+
+    /* Mobile menu (hidden by default) */
+    .mobile-menu {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        padding: 20px;
+    }
+
+    .mobile-menu a {
+        padding: 10px 0;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    /* Responsive rules */
+    @media (max-width: 768px) {
+
+        ul {
+            display: none;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        /* When checkbox is checked → show menu */
+        #menu-toggle:checked ~ .mobile-menu {
+            display: flex;
+        }
+    }

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test</title>
+<style>
+    .small, .big {
+        padding: 10px 20px;
+        font-size: 30px;
+        font-weight: bold;
+        border-radius: 8px;
+    }
+
+    .small { 
+        display: none;
+        background: #ff6b6b; 
+        color: #fff; 
+    }
+
+    .big { 
+        display: inline-block;
+        background: #8fd35c; 
+        color: #fff; 
+    }
+
+    @media only screen and (max-width: 500px) {
+        .big { display: none; }
+        .small { display: inline-block; }
+    }
+</style>
+</head>
+<body>
+    <span class="small">I'm SMALL 😥</span>
+    <span class="big">I'm BIG 😱</span>
+</body>
+</html>
